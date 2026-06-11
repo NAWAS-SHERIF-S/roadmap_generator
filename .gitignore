@@ -1,0 +1,16 @@
+# Maven Target directories
+backend/target/
+backend/.idea/
+backend/*.iml
+
+# Node / Frontend targets
+frontend/node_modules/
+frontend/dist/
+frontend/*.local
+
+# System/IDE configurations
+.idea/
+.vscode/
+*.log
+.DS_Store
+Thumbs.db
